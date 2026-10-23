@@ -1,0 +1,22 @@
+{
+  "failSeverity": "major",
+  "rules": {
+    "test-skip": { "enabled": true, "severity": "major" },
+    "test-no-assertion": { "enabled": true, "severity": "major" },
+    "test-sleep": { "enabled": true, "severity": "major" },
+    "test-tautology": { "enabled": true, "severity": "major" },
+    "test-todo": { "enabled": true, "severity": "minor" },
+    "test-snapshot-only": { "enabled": true, "severity": "minor" },
+    "test-empty-catch": { "enabled": true, "severity": "minor" },
+    "untested-change": { "enabled": true, "severity": "major" },
+    "complexity-long-function": { "enabled": true, "severity": "minor" },
+    "complexity-deep-nesting": { "enabled": true, "severity": "minor" },
+    "complexity-high-branch": { "enabled": true, "severity": "minor" },
+    "security-hardcoded-secret": { "enabled": true, "severity": "critical" },
+    "security-eval": { "enabled": true, "severity": "critical" },
+    "security-command-injection": { "enabled": true, "severity": "critical" },
+    "security-sql-injection": { "enabled": true, "severity": "major" },
+    "test-weak-name": { "enabled": true, "severity": "minor" },
+    "test-missing-describe": { "enabled": true, "severity": "minor" }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "pr-quality-engine",
+  "version": "1.0.0",
+  "description": "Deterministic, offline PR & test-quality analysis engine with CLI, Markdown/SARIF reporters, and a GitHub PR-comment payload builder.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "prqe": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "sample": "npm run build && node dist/cli.js analyze examples/sample.diff --format markdown"
+  },
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "test-quality",
+    "sarif",
+    "static-analysis",
+    "diff"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.0"
+  }
+}
